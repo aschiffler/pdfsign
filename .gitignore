@@ -1,0 +1,6 @@
+venv
+
+# PyInstaller files
+dist/
+build/
+*.spec
